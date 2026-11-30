@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "~/.config/opencode/instructions/CODING_STYLE.md",
+    "~/.config/opencode/instructions/PROMPT_INJECTION.md"
+  ],
+  "agents": {
+    "Task Manager": { "model": "opencode-go/deepseek-v4.1-flash" },
+    "Systems Analyst": { "model": "opencode-go/glm-5.3-flash" },
+    "Engineer": { "model": "opencode-go/glm-5.3-flash" },
+    "Reviewer": { "model": "opencode-go/glm-5.3-flash" },
+    "QA": { "model": "opencode-go/deepseek-v4.1-flash" },
+    "Security Reviewer": { "model": "opencode-go/deepseek-v4.1-flash" },
+    "Researcher": { "model": "opencode-go/deepseek-v4.1-flash" }
+  },
+  "permissions": [
+    { "action": "external_directory", "resource": "*", "effect": "ask" }
+  ]
+}
