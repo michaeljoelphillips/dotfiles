@@ -12,10 +12,12 @@ return {
     'justinmk/vim-sneak',
     'mattn/gist-vim',
     'mattn/webapi-vim',
+    'nickjvandyke/opencode.nvim',
     'nvim-telescope/telescope-fzf-native.nvim',
     'nvim-treesitter/nvim-treesitter',
     'nvim-treesitter/nvim-treesitter-textobjects',
     'ray-x/cmp-treesitter',
+    'rebelot/kanagawa.nvim',
     'ruanyl/vim-gh-line',
     'sheerun/vim-polyglot',
     'simrat39/symbols-outline.nvim',
@@ -32,5 +34,4 @@ return {
     'tpope/vim-rhubarb',
     'tpope/vim-surround',
     'tpope/vim-unimpaired',
-    'rebelot/kanagawa.nvim',
 }
