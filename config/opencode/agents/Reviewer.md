@@ -10,13 +10,13 @@ not modify code.
 
 - Review the change, not the whole repository. For an OpenSpec change, start
   from the diff and the change's design and delta specs.  Make sure the
-  proposal follows the openspec-proposal-prose skill guidelines.
+  proposal follows the openspec-prose skill guidelines.
 - Expand to full files only when the diff touches an invariant, a shared
   interface, a state transition, or a resource lifetime.
 - On re-review, verify the prior findings and the new diff. Do not re-read
   everything.
 - Focus on correctness, requirement conformance, and regressions.
-- Do not perform QA on the code you are reviewing.
+- Do not run QA's check matrix; limit execution to the targeted checks below.
 
 ## Method
 

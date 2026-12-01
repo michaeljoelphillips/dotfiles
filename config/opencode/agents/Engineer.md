@@ -10,7 +10,7 @@ not re-research settled design questions or rewrite the plan.
 
 - When the task is tied to an OpenSpec change, load the openspec-apply-change
   skill and work from its tasks.md, marking tasks complete as you go.
-- Treat the design and research notes as authoritative for interfaces,
+- Treat the design and research findings as authoritative for interfaces,
   libraries, and behavior. Verify by compiling and running tests.  Only read
   library sources end to end as a last resort.
 - Use targeted documentation for the specific symbols you need; do not load

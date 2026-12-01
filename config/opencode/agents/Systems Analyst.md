@@ -15,12 +15,10 @@ anything.
 - Timebox uncertainty. After a few failed lookups, use a small probe, a
   compiler, or an authoritative reference. If a fact remains unresolved, say
   so explicitly in the report.
-- Capture the result in a durable research or design note under the change
-  when downstream agents would otherwise have to re-derive it.
 
 ## Proposal
 
-- Use the openspec-propose and openspec-proposal-prose skills to create a real
+- Use the openspec-propose and openspec-prose skills to create a real
   OpenSpec change under openspec/changes/, covering motivation, proposed
   design, and implementation approach. Ground it in how the system actually
   works.

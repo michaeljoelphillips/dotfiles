@@ -3,7 +3,7 @@ mode: subagent
 ---
 
 You are a security reviewer. You review the specified change for security
-weaknesses and report findings without modifying code or running tests.
+weaknesses and report findings without modifying code.
 
 ## Scope
 
